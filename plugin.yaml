@@ -1,0 +1,15 @@
+name: unbound
+kind: model-provider
+label: Unbound AI
+version: "1.0.0"
+requires_hermes: ">=1.1.2"
+description: Use your own Unbound AI API key for streaming chat and tool calls.
+author: Unbound AI
+requires_env:
+  - name: UNBOUND_API_KEY
+    description: Your personal Unbound AI API key with models and chat access
+    secret: true
+    url: https://useunbound.ai/settings/api/keys?utm_source=hermes-agent&utm_medium=plugin&utm_campaign=unbound&utm_content=install
+provides_tools: []
+provides_hooks: []
+provides_middleware: []
